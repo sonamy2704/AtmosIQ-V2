@@ -1,0 +1,12 @@
+{
+  "name": "atmosiq-v2",
+  "version": "2.0.0",
+  "description": "AtmosIQ – AI Weather Intelligence Platform",
+  "scripts": {
+    "start": "node backend/server.js",
+    "build": "cd backend && npm install"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
